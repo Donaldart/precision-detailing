@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services | Detailing Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#333333",
+                        "silver": "#C0C0C0",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#121212",
+                    },
+                    fontFamily: {
+                        "display": ["Montserrat", "sans-serif"],
+                        "sans": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .silver-gradient {
+            background: linear-gradient(135deg, #e2e2e2 0%, #c0c0c0 50%, #8e8e8e 100%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<!-- Top Navigation -->
+<header class="sticky top-0 z-50 w-full border-b border-white/10 bg-background-dark/80 backdrop-blur-md">
+<div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="p-2 bg-primary rounded-lg">
+<span class="material-symbols-outlined text-silver">directions_car</span>
+</div>
+<h1 class="text-xl font-extrabold tracking-tighter uppercase italic">Detailing<span class="text-silver">Hub</span></h1>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-semibold hover:text-silver transition-colors" href="#">Services</a>
+<a class="text-sm font-semibold hover:text-silver transition-colors" href="#">Gallery</a>
+<a class="text-sm font-semibold hover:text-silver transition-colors" href="#">About</a>
+<a class="text-sm font-semibold hover:text-silver transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="px-6 py-2.5 bg-silver text-background-dark font-bold text-sm rounded-lg hover:bg-white transition-all uppercase tracking-wide">
+                    Book Now
+                </button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-12">
+<!-- Hero Section -->
+<section class="relative mb-20 overflow-hidden rounded-3xl">
+<div class="aspect-[21/9] w-full bg-cover bg-center" data-alt="Close up of a luxury car being detailed with steam and polish" style="background-image: linear-gradient(to right, rgba(18,18,18,0.9), rgba(18,18,18,0.2)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuDaplFklFJBU2mQKC40lT3TjAfGg53W6gaQg_n2OeUvQCMbsJXfw_GY2M9_y81fLwqPn-7bAOuC1133D8SjO5cMCVjCMvopkLCcPF433cbMkzmxIRAz0FId5ioMr-7fqDP-Cb0SBBUDOyGhcBu2DxWDmdJYixc14TS9_qmJAOB8ApjjJ7CtkgS66uqbYWaJpB8Wg-UvNpCPWnk8YgatkDeG6zwH57nnHeXjRZbtVFqQbBHGyXDDcLk5ayfzDq_PYpELqXKu5_-tKe8');">
+<div class="absolute inset-0 flex flex-col justify-center p-12">
+<span class="text-silver font-bold tracking-[0.3em] uppercase mb-4 text-sm">Premium Automotive Care</span>
+<h2 class="text-5xl md:text-7xl font-black mb-6 leading-tight">Mastering the <br/><span class="text-silver italic">Art of Shine.</span></h2>
+<p class="max-w-xl text-slate-400 text-lg font-light leading-relaxed">Experience a level of cleanliness you didn't think was possible. Our silver-standard packages are designed for enthusiasts who demand perfection.</p>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<div class="mb-12">
+<h3 class="text-3xl font-black mb-2 uppercase tracking-tight">Our Service Packages</h3>
+<div class="h-1 w-20 bg-silver mb-8"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
+<!-- Interior Detail -->
+<div class="glass-card flex flex-col rounded-2xl overflow-hidden group hover:border-silver/30 transition-all">
+<div class="h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Immaculate luxury car interior leather seats" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHHm4ra59DqCIjuu65q8yMIUYD-T3MWhRM7aijxz0eEuODLgxnuUityPn_lWfqpp0F5nLYsHjMP5i9UShNf8-5LsKC8F54FuUx1sbcp3Kb-pDYt__0O1npY2Sv84F_nQ4XGFg1XK99VzQBglNAMMJelKIJgkm0CUCAqKt_Mn7gwO55ZMllNVOlC7GKPnt2HWHRU81zJSGCmTDKIKOwhIar46tN_IvjQttUPKBM5fZtbjpyGglcUooq0_mc75k8_uUJyn62MHAejb8"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-4">
+<h4 class="text-xl font-bold">Interior Detail</h4>
+<span class="text-silver font-bold">$179+</span>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed mb-6 flex-1">
+                        Comprehensive deep clean of all surfaces. Steam cleaning, leather conditioning, stain removal, and high-suction vacuuming for a showroom-fresh cabin.
+                    </p>
+<ul class="text-xs text-slate-500 space-y-2 mb-8">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[14px] text-silver">check_circle</span> Antibacterial Steaming</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[14px] text-silver">check_circle</span> Leather Feeding</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[14px] text-silver">check_circle</span> Headliner Spot Clean</li>
+</ul>
+<button class="w-full py-3 bg-white/5 border border-white/10 hover:bg-silver hover:text-background-dark font-bold rounded-xl transition-all text-sm uppercase tracking-wider">
+                        Book This Service
+                    </button>
+</div>
+</div>
+<!-- Exterior Detail -->
+<div class="glass-card flex flex-col rounded-2xl overflow-hidden group hover:border-silver/30 transition-all">
+<div class="h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Water beading on a freshly waxed black car hood" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAD5d3eXwDXWv_uw9CXR0leF5078IsLxYbkhVzGWWIIg3SNsFlQn9NW9JPeqRpvxUNzPuvvd5Utsj6Ft0ZW_rphCuvHWiaeCvjv3y5FIDjfv9uLidVDL3Gl6BCQ8N8VDh0nIapOoED_L7aBlKOT1WF0rfRygAGI84VN_mSHG_OvDvylwihZp5sVIANk59TY_uFqqCxKmAxG3VJyI18-pK_UC_LJTI3M8a6BAoD_h8UlNE1XyDRadDRMGqkJxr-S5Fy55iqtWLGsSAM"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-4">
+<h4 class="text-xl font-bold">Exterior Detail</h4>
+<span class="text-silver font-bold">$149+</span>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed mb-6 flex-1">
+                        Three-stage decontamination process including high-pressure wash, clay bar treatment, and premium carnauba wax protection for brilliant gloss.
+                    </p>
+<ul class="text-xs text-slate-500 space-y-2 mb-8">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[14px] text-silver">check_circle</span> Iron Decontamination</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[14px] text-silver">check_circle</span> Wheel &amp; Arches Detail</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[14px] text-silver">check_circle</span> Hand Polish Finish</li>
+</ul>
+<button class="w-full py-3 bg-white/5 border border-white/10 hover:bg-silver hover:text-background-dark font-bold rounded-xl transition-all text-sm uppercase tracking-wider">
+                        Book This Service
+                    </button>
+</div>
+</div>
+<!-- Full Detail -->
+<div class="glass-card flex flex-col rounded-2xl overflow-hidden border-silver/50 group hover:border-silver transition-all relative">
+<div class="absolute top-4 right-4 z-10">
+<span class="bg-silver text-background-dark text-[10px] font-black px-3 py-1 rounded-full uppercase">Most Popular</span>
+</div>
+<div class="h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Professional detailer polishing a red sports car" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNVSO1Sd4lmz_iRSciOY_HFmmETabaP_XYAixAMhGrqpRJaGmWjne19kK0Re_FeTqZnFKIUygmAxQSwVo0U58jFAUhQnigHBydQpxF3tXoB0E5ehxM291tfKUg7oIp81R1DUxJ0MDd9zGVVILzJVVZN-6tntM0RBRRcrkUZOemHfbf1PpR7gxEnt47ow3CibKg8Ycrtfl4zmUEs-4L7h7ISp5-Iut2RIqYgefUxYA38h6Y4nW2omDrJ2Ud9YJlrwO19t2cGNqq2jk"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-4">
+<h4 class="text-xl font-bold">Full Detail</h4>
+<span class="text-silver font-bold">$299+</span>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed mb-6 flex-1">
+                        The ultimate restoration. Combining our interior and exterior packages plus engine bay cleaning and tire dressing for a total vehicle transformation.
+                    </p>
+<ul class="text-xs text-slate-500 space-y-2 mb-8">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[14px] text-silver">check_circle</span> Engine Bay Detail</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[14px] text-silver">check_circle</span> Odor Neutralization</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[14px] text-silver">check_circle</span> Ceramic Sealant</li>
+</ul>
+<button class="w-full py-3 bg-silver text-background-dark font-bold rounded-xl hover:bg-white transition-all text-sm uppercase tracking-wider">
+                        Book This Service
+                    </button>
+</div>
+</div>
+<!-- Ceramic Coating -->
+<div class="glass-card flex flex-col rounded-2xl overflow-hidden group hover:border-silver/30 transition-all">
+<div class="h-48 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Supercar with mirror-like ceramic coating finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxm6XPxIKMosJryO-bu8Ezvfr4dbzoKdIbqefj_OCH5DuithKFEHDK4QLA1cDazjCCJPm2OA88Dma1eqVuMTUj98fKxg4WOQYuIOtekowRwpPsQY4JbXSd49iW63OesBKqETB6EseB_hpS15kACRLbt48N2QRSGrDGO-IfptqKcbacy3UouFIfCT5tgFeAxKhk1Mq828__ObZAHuc5-K84iaHnQPGnk2oHpdGwvH-tCcDpTwOXMooM726MCIVs2HwPXDxAySDsRLw"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex justify-between items-start mb-4">
+<h4 class="text-xl font-bold">Ceramic Coating</h4>
+<span class="text-silver font-bold">Quote</span>
+</div>
+<p class="text-slate-400 text-sm leading-relaxed mb-6 flex-1">
+                        Professional-grade nano-ceramic coating. Creates a permanent sacrificial barrier against UV rays, chemicals, and scratches. Includes paint correction.
+                    </p>
+<ul class="text-xs text-slate-500 space-y-2 mb-8">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[14px] text-silver">check_circle</span> 3-5 Year Durability</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[14px] text-silver">check_circle</span> Extreme Hydrophobicity</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-[14px] text-silver">check_circle</span> Mirror-Like Shine</li>
+</ul>
+<button class="w-full py-3 bg-white/5 border border-white/10 hover:bg-silver hover:text-background-dark font-bold rounded-xl transition-all text-sm uppercase tracking-wider">
+                        Inquire Now
+                    </button>
+</div>
+</div>
+</div>
+<!-- Add-ons Section -->
+<section class="bg-primary/20 rounded-3xl p-10 border border-white/5">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
+<div class="lg:col-span-1">
+<h3 class="text-2xl font-bold mb-4 uppercase italic tracking-tighter">Premium Add-ons</h3>
+<p class="text-slate-400 text-sm mb-6">Customize your experience with our specialized targeted treatments for your vehicle's specific needs.</p>
+<button class="flex items-center gap-2 text-silver font-bold uppercase text-xs tracking-widest hover:gap-4 transition-all">
+                        View all options <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="lg:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="p-4 rounded-xl bg-background-dark/50 border border-white/5 flex items-center gap-4">
+<div class="p-2 bg-silver/10 rounded-lg"><span class="material-symbols-outlined text-silver">lightbulb</span></div>
+<div>
+<p class="font-bold text-sm">Headlight Restoration</p>
+<p class="text-xs text-slate-500">From $80 per set</p>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-background-dark/50 border border-white/5 flex items-center gap-4">
+<div class="p-2 bg-silver/10 rounded-lg"><span class="material-symbols-outlined text-silver">air</span></div>
+<div>
+<p class="font-bold text-sm">Ozone Odor Treatment</p>
+<p class="text-xs text-slate-500">Starting at $60</p>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-background-dark/50 border border-white/5 flex items-center gap-4">
+<div class="p-2 bg-silver/10 rounded-lg"><span class="material-symbols-outlined text-silver">pet_supplies</span></div>
+<div>
+<p class="font-bold text-sm">Pet Hair Removal</p>
+<p class="text-xs text-slate-500">Starting at $50</p>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-background-dark/50 border border-white/5 flex items-center gap-4">
+<div class="p-2 bg-silver/10 rounded-lg"><span class="material-symbols-outlined text-silver">cleaning_services</span></div>
+<div>
+<p class="font-bold text-sm">Convertible Top Care</p>
+<p class="text-xs text-slate-500">Starting at $120</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-white/10 mt-20 py-12 bg-background-dark">
+<div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3">
+<div class="p-2 bg-primary rounded-lg">
+<span class="material-symbols-outlined text-silver">directions_car</span>
+</div>
+<h1 class="text-xl font-extrabold tracking-tighter uppercase italic">Detailing<span class="text-silver">Hub</span></h1>
+</div>
+<p class="text-slate-500 text-sm">© 2024 Detailing Hub Premium Automotive Care. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-slate-400 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">thumb_up</span></a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">photo_camera</span></a>
+</div>
+</div>
+</footer>
+</body></html>

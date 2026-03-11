@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#333333",
+                        "accent": "#C0C0C0", // Metallic Silver
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#191919",
+                    },
+                    fontFamily: {
+                        "display": ["Montserrat", "sans-serif"],
+                        "sans": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.75rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .metallic-silver {
+            background: linear-gradient(135deg, #e0e0e0 0%, #909090 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Navigation Bar -->
+<header class="sticky top-0 z-50 w-full border-b border-white/10 bg-background-dark/80 backdrop-blur-md px-6 md:px-12 py-4">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-primary p-2 rounded-lg">
+<span class="material-symbols-outlined text-accent" style="font-variation-settings: 'FILL' 1">shield</span>
+</div>
+<h2 class="text-xl font-display font-extrabold tracking-tight uppercase italic">Detailing <span class="text-accent">Hub</span></h2>
+</div>
+<nav class="hidden md:flex items-center gap-8 font-display text-sm font-semibold uppercase tracking-wider">
+<a class="hover:text-accent transition-colors" href="#">Home</a>
+<a class="hover:text-accent transition-colors" href="#">Services</a>
+<a class="hover:text-accent transition-colors text-accent" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="bg-primary hover:bg-slate-700 text-white rounded-lg px-4 py-2 text-sm font-bold transition-all border border-white/10 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">calendar_month</span>
+                        Book Now
+                    </button>
+<div class="size-10 rounded-full border border-accent/30 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="User profile circular avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBb1H41gUMVstQcIX6VMOQJRBokeTAIAZA17zZ4WblKDw09ltZqEw2Ns07gNk9HYR0UosHgYwldC5aR0-3K3VgA-sOSQ-OqkFdahI0fvc2k7FeSg7oK2sYG1NduZ1NGBXCwVrSiX288ZbnUUQ0P4yZRRuDSpfI6QFiqmSS1x_Jqjp0e-K-zOLbPWXD9ASjyl0MpcrxyEBEJPXXO1VTbpXK9FfPIMC_tKl-_W0VAuR1rKqnBpXajRvT08_x2MIi9PZHRCJk-oCA8Nw0"/>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-7xl mx-auto px-6 py-12 lg:py-20">
+<div class="grid lg:grid-cols-2 gap-16">
+<!-- Left Column: Contact Info -->
+<div class="flex flex-col gap-8">
+<div>
+<span class="inline-block px-3 py-1 bg-primary text-accent text-xs font-bold uppercase tracking-widest rounded mb-4">Get In Touch</span>
+<h1 class="text-5xl md:text-6xl font-display font-black text-white leading-tight mb-6 italic uppercase">
+                            Denver's Premier <br/> <span class="metallic-silver">Auto Care.</span>
+</h1>
+<p class="text-slate-400 text-lg leading-relaxed max-w-lg">
+                            Whether it's a routine wash or a full ceramic coating, our team of experts is ready to restore your vehicle's showroom shine.
+                        </p>
+</div>
+<div class="grid sm:grid-cols-2 gap-6 mt-4">
+<div class="glass-panel p-6 rounded-xl flex flex-col gap-4">
+<div class="size-12 rounded-lg bg-primary/40 flex items-center justify-center">
+<span class="material-symbols-outlined text-accent">phone_in_talk</span>
+</div>
+<div>
+<p class="text-slate-400 text-sm font-medium uppercase tracking-wider mb-1">Call Us</p>
+<p class="text-white font-display font-bold text-lg">(303) 555-0123</p>
+</div>
+</div>
+<div class="glass-panel p-6 rounded-xl flex flex-col gap-4">
+<div class="size-12 rounded-lg bg-primary/40 flex items-center justify-center">
+<span class="material-symbols-outlined text-accent">mail</span>
+</div>
+<div>
+<p class="text-slate-400 text-sm font-medium uppercase tracking-wider mb-1">Email Us</p>
+<p class="text-white font-display font-bold text-lg">care@detailinghub.com</p>
+</div>
+</div>
+</div>
+<div class="glass-panel p-6 rounded-xl flex flex-col gap-4 mt-2">
+<div class="flex items-center gap-4">
+<div class="size-12 rounded-lg bg-primary/40 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-accent">location_on</span>
+</div>
+<div>
+<p class="text-slate-400 text-sm font-medium uppercase tracking-wider mb-1">Our Location</p>
+<p class="text-white font-display font-bold text-lg">1245 Speer Blvd, Denver, CO 80204</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Contact Form -->
+<div class="relative">
+<!-- Decorative Shield Background -->
+<div class="absolute -top-10 -right-10 opacity-5 pointer-events-none">
+<span class="material-symbols-outlined text-[300px]" style="font-variation-settings: 'FILL' 1">shield</span>
+</div>
+<div class="bg-primary/20 border border-white/5 p-8 md:p-10 rounded-xl relative z-10 backdrop-blur-sm">
+<h3 class="text-2xl font-display font-bold text-white mb-8">Send a Message</h3>
+<form class="space-y-6">
+<div class="grid md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="text-xs font-bold uppercase tracking-widest text-slate-400 px-1">Full Name</label>
+<input class="bg-background-dark border-white/10 rounded-lg py-4 px-5 text-white focus:ring-accent focus:border-accent transition-all placeholder:text-slate-600" placeholder="John Doe" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-xs font-bold uppercase tracking-widest text-slate-400 px-1">Email Address</label>
+<input class="bg-background-dark border-white/10 rounded-lg py-4 px-5 text-white focus:ring-accent focus:border-accent transition-all placeholder:text-slate-600" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-xs font-bold uppercase tracking-widest text-slate-400 px-1">Service Interested In</label>
+<select class="bg-background-dark border-white/10 rounded-lg py-4 px-5 text-white focus:ring-accent focus:border-accent transition-all">
+<option>Ceramic Coating</option>
+<option>Full Interior Detail</option>
+<option>Paint Correction</option>
+<option>Executive Wash</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="text-xs font-bold uppercase tracking-widest text-slate-400 px-1">Your Message</label>
+<textarea class="bg-background-dark border-white/10 rounded-lg py-4 px-5 text-white focus:ring-accent focus:border-accent transition-all placeholder:text-slate-600" placeholder="Tell us about your vehicle..." rows="4"></textarea>
+</div>
+<button class="w-full bg-accent hover:bg-white text-primary font-display font-black py-4 rounded-lg uppercase tracking-widest flex items-center justify-center gap-3 transition-all transform active:scale-[0.98]" type="submit">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">shield</span>
+                                Send Message
+                            </button>
+</form>
+</div>
+</div>
+</div>
+<!-- Map Section -->
+<div class="mt-20 lg:mt-32">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+<div>
+<h2 class="text-3xl font-display font-extrabold text-white italic uppercase tracking-tight">Visit Our <span class="text-accent">Shop</span></h2>
+<p class="text-slate-400 mt-2">Conveniently located in the heart of Denver.</p>
+</div>
+<div class="flex items-center gap-2 text-accent font-display font-bold uppercase text-sm tracking-widest">
+<span class="material-symbols-outlined">directions_car</span>
+                        Get Directions
+                    </div>
+</div>
+<div class="w-full h-[450px] rounded-xl overflow-hidden border border-white/10 bg-primary/20 relative group">
+<img class="w-full h-full object-cover opacity-60 grayscale hover:grayscale-0 transition-all duration-700" data-alt="Modern dark themed map showing Denver Colorado downtown area" data-location="Denver, Colorado" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHByELSx4cncqusXQy0Z_bivDUp62Mouf_FiIMPYqrtySEnu_cb7_F4F6kimO1C_3tmHyVAnG2Qa9x4M8EKE5Sk386FbdxtDuZaECDVfZN929uk7FTBuh6n81RpjQmblqoCz7fQLSVZAQzIL8ZQ91VwAOi0OB-WlORYSVHmZvdLGH_R5pDlMsNzDzoV_zoKZrc_4lMHVKmv5kojT5p9uxpYW_zyXuBc35TJRCOygSCi0rhFsvCdLocdQt_nG_O9EC5fmQrQKYH23g"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent pointer-events-none"></div>
+<!-- Map Pin Mockup -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+<div class="relative flex items-center justify-center">
+<div class="absolute w-24 h-24 bg-accent/20 rounded-full animate-ping"></div>
+<div class="relative size-12 bg-accent rounded-full border-4 border-background-dark flex items-center justify-center shadow-2xl">
+<span class="material-symbols-outlined text-primary font-bold">shield</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-primary/30 border-t border-white/5 py-12 px-6">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-accent" style="font-variation-settings: 'FILL' 1">shield</span>
+<h2 class="text-lg font-display font-extrabold text-white tracking-tight uppercase italic">Detailing <span class="text-accent">Hub</span></h2>
+</div>
+<p class="text-slate-500 text-sm">© 2024 Detailing Hub. All protection guaranteed.</p>
+<div class="flex gap-6">
+<a class="text-slate-400 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">social_leaderboard</span></a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">camera</span></a>
+<a class="text-slate-400 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">video_library</span></a>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

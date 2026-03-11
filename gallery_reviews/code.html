@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery | Detailing Hub - Premium Auto Care</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#333333",
+                        "accent": "#E5E7EB",
+                        "background-light": "#f7f7f7",
+                        "background-dark": "#121212",
+                        "neutral-dark": "#1e1e1e",
+                        "metallic": "#9ca3af"
+                    },
+                    fontFamily: {
+                        "display": ["Montserrat", "sans-serif"],
+                        "sans": ["Montserrat", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Montserrat', sans-serif; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+<!-- Navigation -->
+<header class="sticky top-0 z-50 w-full border-b border-white/10 bg-background-dark/80 backdrop-blur-md px-6 lg:px-20 py-4">
+<div class="max-w-[1400px] mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="text-accent">
+<span class="material-symbols-outlined text-3xl">minor_crash</span>
+</div>
+<h2 class="text-xl font-extrabold tracking-tighter uppercase italic">Detailing <span class="text-metallic">Hub</span></h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-semibold hover:text-metallic transition-colors" href="#">Home</a>
+<a class="text-sm font-semibold hover:text-metallic transition-colors" href="#">Services</a>
+<a class="text-sm font-semibold text-white border-b-2 border-white pb-1" href="#">Gallery</a>
+<a class="text-sm font-semibold hover:text-metallic transition-colors" href="#">Reviews</a>
+<a class="text-sm font-semibold hover:text-metallic transition-colors" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="bg-white text-black px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-metallic transition-all">
+                    Book Now
+                </button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- Hero Section -->
+<section class="relative h-[60vh] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-b from-black/60 to-background-dark z-10"></div>
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Close up of a shiny black luxury car hood" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC7N-WCbeYKROaNPqSXEU8Yq06CG61d0QJ90dQWsz64g3y-NgbJhZDKYYo927fuZsJ5opZM0a4pGNRwgqYc3D4vRKOF-WtIRSL83bhw86stKo8Aw2Gw82b-bMfpAiea2fbi_56BBmtVzvd5nxOSgxBXicFx7o6GBQrqvC0LhKUx5WMlvX1kTJNhobqRggB0FCgttXF-6eZLkHLczEpWTeOq6ee_4-3IACtuabh6OI_n9FdOJ2dyyPeV6qSzffkKI29YI-ljEwoTT2w')"></div>
+<div class="relative z-20 text-center px-4">
+<h1 class="text-5xl md:text-7xl font-black mb-4 tracking-tighter uppercase italic">The Art of <span class="text-metallic">Refinement</span></h1>
+<p class="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto font-light">Showcasing the pinnacle of paint correction and ceramic protection.</p>
+</div>
+</section>
+<!-- Filter Tabs -->
+<div class="max-w-[1400px] mx-auto px-6 lg:px-20 -mt-8 relative z-30">
+<div class="bg-neutral-dark p-2 rounded-xl border border-white/5 flex flex-wrap gap-2 shadow-2xl">
+<button class="bg-white text-black px-6 py-3 rounded-lg text-sm font-bold uppercase tracking-wider">All Projects</button>
+<button class="hover:bg-primary/50 text-slate-300 px-6 py-3 rounded-lg text-sm font-bold uppercase tracking-wider transition-all">Paint Correction</button>
+<button class="hover:bg-primary/50 text-slate-300 px-6 py-3 rounded-lg text-sm font-bold uppercase tracking-wider transition-all">Ceramic Coating</button>
+<button class="hover:bg-primary/50 text-slate-300 px-6 py-3 rounded-lg text-sm font-bold uppercase tracking-wider transition-all">Interior Detail</button>
+</div>
+</div>
+<!-- Gallery Grid -->
+<section class="max-w-[1400px] mx-auto px-6 lg:px-20 py-16">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Transformation Card 1 -->
+<div class="group relative overflow-hidden rounded-xl bg-neutral-dark border border-white/5">
+<div class="aspect-[4/5] overflow-hidden">
+<img class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Dark blue sports car with mirror finish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGdVjeV4DGJ23AaOobr0wwpbUroHTZLBRqrul6TsSZ29n3ETx6m_07ndIWwPVAIWlb3MNyEdvpE_D0sdPMDXFFMQaIM1TMZBPbeRzQewgBeS5fiNJGeA0mHohtrW-I8YywWiQ5omCH8ijPALSgZo0jNXmdudG7Nw1kcVSiS1nqGOd8Z0G2oN0_PFQOgujwcmAREfCP-yE_WghZoRNj6TkEy50jtmtpa8lkmNyBa7xZkYdVSiLnnaSrrRTF5UPrbfyt51oh8fbpC2o"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-8">
+<span class="text-xs font-bold text-metallic uppercase tracking-widest mb-2">Ceramic Pro Gold</span>
+<h3 class="text-2xl font-bold">Porsche 911 GT3</h3>
+<p class="text-sm text-slate-400 mt-2">Full multi-stage correction followed by 9H ceramic shield.</p>
+</div>
+<div class="absolute top-4 left-4 bg-black/70 backdrop-blur-md px-3 py-1 rounded text-[10px] font-bold uppercase tracking-widest border border-white/10">After</div>
+</div>
+<!-- Transformation Card 2 -->
+<div class="group relative overflow-hidden rounded-xl bg-neutral-dark border border-white/5">
+<div class="aspect-[4/5] overflow-hidden">
+<img class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close up of metallic silver car emblem and bodywork" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8jyBMl1O7mtkL91T-dyJl4xTrKiEeZQgD5uYWV4LdiQJ4athRIRDliB8MLx5FKX-ARVvyRVH_xJG7SKNV0INGnor3I0bT2HbEPuTrSU28A5COgkgbg7WfA4L0qeAzkZdR9sZZkaU1swHomPju9e4WsFAFl8pC22xyo3dKlTv0B0-gnyqZEL3cTPHq3_rqik0Rg0nTF5l6WS42ChOMRsrI1jFnHARKd0yIbj8xtqKuHtqe6gqrF4sZ7ux_8N8AFXGOsZ9eACSt2UM"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-8">
+<span class="text-xs font-bold text-metallic uppercase tracking-widest mb-2">Paint Restoration</span>
+<h3 class="text-2xl font-bold">BMW M4 Competition</h3>
+<p class="text-sm text-slate-400 mt-2">Removing swirl marks and restoring factory gloss levels.</p>
+</div>
+</div>
+<!-- Transformation Card 3 -->
+<div class="group relative overflow-hidden rounded-xl bg-neutral-dark border border-white/5">
+<div class="aspect-[4/5] overflow-hidden">
+<img class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Reflective black luxury sedan in a dark studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5uXoCQEY-E4LbpScRTCI6NoehybKW44fHfSk5M1NC7aZHhR6WBDG7D62T-m5_zHZYzlq1zxfpi3D6uok_v30_zT_SVbjgxTUB0-muL1YvnHuCeusQrZVu5LFNd1m2w_5npmzZ6949yR6ZZlKVtjNu8BoImDtb14jVPSR9_l9ZjzjUfkPJc7hTo3H3po2-jDfxFc6pgXGQNsWBzi60fEKsg3syk5zJQy9UvKRh5GghsDakFrIoDLfw1xBPCSqxIMmJqaKcAFkYu1g"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-8">
+<span class="text-xs font-bold text-metallic uppercase tracking-widest mb-2">Surface Protection</span>
+<h3 class="text-2xl font-bold">Mercedes S-Class</h3>
+<p class="text-sm text-slate-400 mt-2">Hydrophobic coating applied for effortless maintenance.</p>
+</div>
+</div>
+<!-- Large Featured Comparison -->
+<div class="md:col-span-2 relative h-[500px] overflow-hidden rounded-xl group">
+<div class="absolute inset-0 grid grid-cols-2">
+<div class="h-full w-full overflow-hidden border-r-2 border-white/20">
+<img class="h-full w-full object-cover grayscale" data-alt="Dull car paint with visible scratches" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBF65HxR2n3Df8xeu1kVS4HW2xvjov8Wi3DKTL9XOEuKYSll_IdXFCJaNj_EG4ZuyWaplLR5EYX6TyjGGB7i3UQAUuuTS1emykDZMlbOO4xa3AVnBkUmnKrCb31x6TVK5pUiD6UiiuGa47VSFq79EvTooftaQb6mGWO3tNm6GST5LcInzeaa1t2Vf6LNt2gR9UWd5i5N_GxzIEO3eCLMZk3A0B78eCbonNC63I7Wccu-FhZDCCYBvkkk20nD7QZ_CctB8Lj1dlfDas"/>
+<div class="absolute top-4 left-4 bg-black/70 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Before</div>
+</div>
+<div class="h-full w-full overflow-hidden">
+<img class="h-full w-full object-cover" data-alt="Brilliantly shiny car paint after polishing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1I80qC4eGLPstu2PZZNBWSE9pBRQkm9q6UkRhGRvGq9Cwtor1iQBzBz6dZ_IYUuB5GA7JPhNqcxWzq5gGUHgbU0puTojuiRjM7LB0iTsctEggZNIO26MUcCVjMuWfRJEt9k_waW4FV5arr561-dtwd1G0uwaXVt-Kswkn2k9gZBhnjQEaGQupKxfyYOKYXjYwib9D3LihHpMwuUaaY5ba2kOdiQ-AuNVjvMpWTKncNgRhtN8VgSo0ajn8kdaT2AwbMWfGpEE-0fk"/>
+<div class="absolute top-4 right-4 bg-white text-black px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">After</div>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 right-0 p-10 bg-gradient-to-t from-black to-transparent">
+<h4 class="text-3xl font-black uppercase italic tracking-tighter">Paint Correction Masterclass</h4>
+<p class="text-slate-300 mt-2">95% defect removal on a vintage muscle car.</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-neutral-dark border border-white/5">
+<div class="aspect-[4/5] overflow-hidden">
+<img class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Red sports car with deep wet-look shine" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYXtQJBlM5Gw9Zbp86ztbwPE6M6sWkWJOzZCrdH-Wu7BNslrFNwyrr4eqmkqsuc2oPctHeLyBJ6_9wGvpQ8xYd-k-UAXlixOGs6kNbSzOnWQpfyWOi3aQ4lZmtG5mO0tlRqBbvUhPEjS6_Ri5OrhnvKqlIkSDg2L-iRhLAx2umE07cbbalG97iNNZQJzjOZvRT983iMYMp_VXXURR-fFaob7WyskKImV7JiK1Hv0NXG8hfH0yCA0hHlICLSYDY4YvCHW5HW_A0yUc"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-8">
+<span class="text-xs font-bold text-metallic uppercase tracking-widest mb-2">Wet Look Finish</span>
+<h3 class="text-2xl font-bold">Ferrari 488 Pista</h3>
+<p class="text-sm text-slate-400 mt-2">Signature gloss enhancement and protective top coat.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Google Reviews Section -->
+<section class="bg-primary/30 py-20 border-y border-white/5">
+<div class="max-w-[1400px] mx-auto px-6 lg:px-20">
+<div class="flex flex-col md:flex-row items-end justify-between mb-12 gap-6">
+<div>
+<div class="flex items-center gap-2 mb-4">
+<div class="flex text-yellow-500">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<span class="text-sm font-bold uppercase tracking-widest">4.9/5 Rating</span>
+</div>
+<h2 class="text-4xl font-black uppercase italic tracking-tighter">What our <span class="text-metallic">Clients say</span></h2>
+</div>
+<a class="flex items-center gap-2 text-metallic font-bold uppercase text-xs tracking-widest border-b border-metallic pb-1 hover:text-white hover:border-white transition-all" href="#">
+                        View All Google Reviews
+                    </a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Review 1 -->
+<div class="bg-neutral-dark p-8 rounded-xl border border-white/5 flex flex-col gap-4">
+<div class="flex items-center gap-4">
+<div class="size-10 rounded-full bg-metallic flex items-center justify-center font-bold text-black">JD</div>
+<div>
+<h4 class="font-bold text-sm">James Donovan</h4>
+<p class="text-[10px] text-slate-500 uppercase tracking-widest">2 weeks ago</p>
+</div>
+</div>
+<div class="flex text-yellow-500 scale-75 origin-left">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<p class="text-sm leading-relaxed text-slate-300">"The level of detail is insane. My car looks better than the day I picked it up from the showroom. The ceramic coating makes washing so much easier."</p>
+<div class="mt-auto flex items-center gap-1 text-[10px] text-blue-400 font-bold uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">verified</span> Verified Google Review
+                        </div>
+</div>
+<!-- Review 2 -->
+<div class="bg-neutral-dark p-8 rounded-xl border border-white/5 flex flex-col gap-4">
+<div class="flex items-center gap-4">
+<div class="size-10 rounded-full bg-metallic flex items-center justify-center font-bold text-black">SR</div>
+<div>
+<h4 class="font-bold text-sm">Sarah Richards</h4>
+<p class="text-[10px] text-slate-500 uppercase tracking-widest">1 month ago</p>
+</div>
+</div>
+<div class="flex text-yellow-500 scale-75 origin-left">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<p class="text-sm leading-relaxed text-slate-300">"Highly professional service. They walked me through the paint correction process and the results speak for themselves. 10/10 would recommend!"</p>
+<div class="mt-auto flex items-center gap-1 text-[10px] text-blue-400 font-bold uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">verified</span> Verified Google Review
+                        </div>
+</div>
+<!-- Review 3 -->
+<div class="bg-neutral-dark p-8 rounded-xl border border-white/5 flex flex-col gap-4">
+<div class="flex items-center gap-4">
+<div class="size-10 rounded-full bg-metallic flex items-center justify-center font-bold text-black">ML</div>
+<div>
+<h4 class="font-bold text-sm">Marcus Lee</h4>
+<p class="text-[10px] text-slate-500 uppercase tracking-widest">3 days ago</p>
+</div>
+</div>
+<div class="flex text-yellow-500 scale-75 origin-left">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<p class="text-sm leading-relaxed text-slate-300">"The best detailing shop in the city. Their attention to detail on the interior is just as impressive as the exterior finish. Truly premium care."</p>
+<div class="mt-auto flex items-center gap-1 text-[10px] text-blue-400 font-bold uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">verified</span> Verified Google Review
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="py-24 text-center px-4">
+<h2 class="text-4xl md:text-5xl font-black uppercase italic tracking-tighter mb-8">Ready to <span class="text-metallic">Shield</span> your ride?</h2>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-white text-black px-10 py-4 rounded-full font-bold uppercase tracking-widest hover:bg-metallic transition-all shadow-xl">Get a Free Quote</button>
+<button class="bg-transparent border border-white/20 text-white px-10 py-4 rounded-full font-bold uppercase tracking-widest hover:bg-white hover:text-black transition-all">Explore Services</button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-neutral-dark border-t border-white/5 py-12 px-6 lg:px-20">
+<div class="max-w-[1400px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="md:col-span-2">
+<div class="flex items-center gap-3 mb-6">
+<div class="text-accent">
+<span class="material-symbols-outlined text-3xl">minor_crash</span>
+</div>
+<h2 class="text-xl font-extrabold tracking-tighter uppercase italic">Detailing <span class="text-metallic">Hub</span></h2>
+</div>
+<p class="text-slate-400 text-sm max-w-sm">Premium automotive detailing studio specializing in high-end paint correction and ceramic protection systems. Based in Chicago, serving the elite.</p>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase tracking-widest mb-6 text-metallic">Location</h4>
+<p class="text-sm text-slate-400 leading-loose">123 Detailer Ave,<br/>Suite 100<br/>Chicago, IL 60601</p>
+<p class="mt-4 text-sm text-slate-400" data-location="Chicago">View on Map</p>
+</div>
+<div>
+<h4 class="text-xs font-bold uppercase tracking-widest mb-6 text-metallic">Contact</h4>
+<p class="text-sm text-slate-400 leading-loose">Mon-Sat: 9am - 6pm<br/>Phone: (555) 123-4567<br/>hello@detailinghub.com</p>
+</div>
+</div>
+<div class="max-w-[1400px] mx-auto mt-12 pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-[10px] text-slate-500 uppercase tracking-widest">© 2024 Detailing Hub. All Rights Reserved.</p>
+<div class="flex gap-6">
+<a class="text-slate-500 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">camera</span></a>
+<a class="text-slate-500 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">social_leaderboard</span></a>
+<a class="text-slate-500 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined">play_circle</span></a>
+</div>
+</div>
+</footer>
+</div>
+</body></html>
